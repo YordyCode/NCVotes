@@ -1,121 +1,121 @@
 {
-  "current_total": 7889249,
+  "current_total": 7900954,
   "new_registrations": {
-    "2_weeks": 10852,
-    "last_election": 557443,
-    "last_general": 918836,
-    "2_years": 970955,
-    "4_years": 2153814
+    "2_weeks": 29222,
+    "last_election": 586450,
+    "last_general": 946085,
+    "2_years": 942793,
+    "4_years": 2145699
   },
   "party_new_regs": {
     "2_weeks": [
       {
         "party": "DEM",
-        "total": 6078
+        "total": 15843
       },
       {
         "party": "GRE",
-        "total": 13
+        "total": 62
       },
       {
         "party": "LIB",
-        "total": 29
+        "total": 99
       },
       {
         "party": "REP",
-        "total": 1414
+        "total": 3743
       },
       {
         "party": "UNA",
-        "total": 3318
+        "total": 9475
       }
     ],
     "last_election": [
       {
         "party": "DEM",
-        "total": 136714
+        "total": 153115
       },
       {
         "party": "GRE",
-        "total": 877
+        "total": 930
       },
       {
         "party": "LIB",
-        "total": 3281
+        "total": 3383
       },
       {
         "party": "REP",
-        "total": 110783
+        "total": 114588
       },
       {
         "party": "UNA",
-        "total": 305788
+        "total": 314434
       }
     ],
     "last_general": [
       {
         "party": "DEM",
-        "total": 216690
+        "total": 232495
       },
       {
         "party": "GRE",
-        "total": 1321
+        "total": 1371
       },
       {
         "party": "LIB",
-        "total": 5729
+        "total": 5827
       },
       {
         "party": "REP",
-        "total": 204520
+        "total": 208127
       },
       {
         "party": "UNA",
-        "total": 490576
+        "total": 498265
       }
     ],
     "2_years": [
       {
         "party": "DEM",
-        "total": 232450
+        "total": 231879
       },
       {
         "party": "GRE",
-        "total": 1424
+        "total": 1364
       },
       {
         "party": "LIB",
-        "total": 6120
+        "total": 5800
       },
       {
         "party": "REP",
-        "total": 221359
+        "total": 207039
       },
       {
         "party": "UNA",
-        "total": 509602
+        "total": 496711
       }
     ],
     "4_years": [
       {
         "party": "DEM",
-        "total": 518825
+        "total": 522990
       },
       {
         "party": "GRE",
-        "total": 3330
+        "total": 3312
       },
       {
         "party": "LIB",
-        "total": 14459
+        "total": 14273
       },
       {
         "party": "REP",
-        "total": 534902
+        "total": 528864
       },
       {
         "party": "UNA",
-        "total": 1082298
+        "total": 1076260
       }
     ]
   },
@@ -123,111 +123,111 @@
     "2_weeks": [
       {
         "age_group": "18-25",
-        "total": 4656
+        "total": 12668
       },
       {
         "age_group": "26-35",
-        "total": 1985
+        "total": 6744
       },
       {
         "age_group": "36-50",
-        "total": 1505
+        "total": 4292
       },
       {
         "age_group": "51-65",
-        "total": 1501
+        "total": 3319
       },
       {
         "age_group": "65+",
-        "total": 1205
+        "total": 2199
       }
     ],
     "last_election": [
       {
         "age_group": "18-25",
-        "total": 323458
+        "total": 334182
       },
       {
         "age_group": "26-35",
-        "total": 196546
+        "total": 203286
       },
       {
         "age_group": "36-50",
-        "total": 169412
+        "total": 173662
       },
       {
         "age_group": "51-65",
-        "total": 135359
+        "total": 138692
       },
       {
         "age_group": "65+",
-        "total": 94061
+        "total": 96263
       }
     ],
     "last_general": [
       {
         "age_group": "18-25",
-        "total": 323458
+        "total": 334182
       },
       {
         "age_group": "26-35",
-        "total": 196546
+        "total": 203286
       },
       {
         "age_group": "36-50",
-        "total": 169412
+        "total": 173662
       },
       {
         "age_group": "51-65",
-        "total": 135359
+        "total": 138692
       },
       {
         "age_group": "65+",
-        "total": 94061
+        "total": 96263
       }
     ],
     "2_years": [
       {
         "age_group": "18-25",
-        "total": 335990
+        "total": 333152
       },
       {
         "age_group": "26-35",
-        "total": 213484
+        "total": 202579
       },
       {
         "age_group": "36-50",
-        "total": 182851
+        "total": 172970
       },
       {
         "age_group": "51-65",
-        "total": 142084
+        "total": 138175
       },
       {
         "age_group": "65+",
-        "total": 96546
+        "total": 95917
       }
     ],
     "4_years": [
       {
         "age_group": "18-25",
-        "total": 660914
+        "total": 664175
       },
       {
         "age_group": "26-35",
-        "total": 494645
+        "total": 491273
       },
       {
         "age_group": "36-50",
-        "total": 441552
+        "total": 437051
       },
       {
         "age_group": "51-65",
-        "total": 326954
+        "total": 324584
       },
       {
         "age_group": "65+",
-        "total": 229749
+        "total": 228616
       }
     ]
   },
@@ -235,71 +235,71 @@
     "2_weeks": [
       {
         "gender": "F",
-        "total": 4761
+        "total": 13347
       },
       {
         "gender": "M",
-        "total": 3393
+        "total": 9161
       },
       {
         "gender": "U",
-        "total": 2698
+        "total": 6714
       }
     ],
     "last_election": [
       {
         "gender": "F",
-        "total": 247023
+        "total": 260470
       },
       {
         "gender": "M",
-        "total": 214195
+        "total": 223631
       },
       {
         "gender": "U",
-        "total": 96224
+        "total": 102348
       }
     ],
     "last_general": [
       {
         "gender": "F",
-        "total": 414479
+        "total": 426914
       },
       {
         "gender": "M",
-        "total": 369221
+        "total": 378108
       },
       {
         "gender": "U",
-        "total": 135135
+        "total": 141062
       }
     ],
     "2_years": [
       {
         "gender": "F",
-        "total": 435885
+        "total": 425386
       },
       {
         "gender": "M",
-        "total": 389478
+        "total": 376628
       },
       {
         "gender": "U",
-        "total": 145591
+        "total": 140778
       }
     ],
     "4_years": [
       {
         "gender": "F",
-        "total": 950885
+        "total": 947396
       },
       {
         "gender": "M",
-        "total": 851428
+        "total": 847253
       },
       {
         "gender": "U",
-        "total": 351499
+        "total": 351048
       }
     ]
   }
