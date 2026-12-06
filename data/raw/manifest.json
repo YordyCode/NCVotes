@@ -653,5 +653,24 @@
       "size_bytes": 4247194587,
       "extracted_from": "ncvoter_statewide_20261129_164406.zip"
     }
+  },
+  {
+    "filename": "ncvoter_statewide_20261206_164855.zip",
+    "url": "https://s3.amazonaws.com/dl.ncsbe.gov/data/ncvoter_Statewide.zip",
+    "file_type": "registration_zip",
+    "downloaded_at": "2026-12-06T16:49:02Z",
+    "metadata": {
+      "size_bytes": 512579435
+    }
+  },
+  {
+    "filename": "ncvoter_Statewide.txt",
+    "url": "https://s3.amazonaws.com/dl.ncsbe.gov/data/ncvoter_Statewide.zip",
+    "file_type": "registration_data",
+    "downloaded_at": "2026-12-06T16:49:12Z",
+    "metadata": {
+      "size_bytes": 4249488160,
+      "extracted_from": "ncvoter_statewide_20261206_164855.zip"
+    }
   }
 ]
